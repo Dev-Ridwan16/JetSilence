@@ -64,7 +64,7 @@ code --install-extension jetsilence-0.0.1.vsix
 
    ```bash
    git clone https://github.com/Dev-Ridwan16/JetSilence.git
-   cd jetsilence-theme
+   cd JetSilence
    ```
 
 2. Install dependencies:
