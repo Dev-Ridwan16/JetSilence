@@ -233,6 +233,8 @@ This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md
 
 **Made with ❤️ for the developer community**
 
+**HAAPY CODING 👨🏾‍💻👩‍💻**
+
 [⭐ Star this repo](../../stargazers) | [🐛 Report Bug](../../issues) | [💡 Request Feature](../../issues)
 
 </div>
